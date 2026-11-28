@@ -151,15 +151,20 @@ accepted
 
     Used the supplied GAME-CONTRACT.md/reference fixtures, starter project, tests/fixtures.test.mjs, browser acceptance tests, supplied --fault modes, local /events.html event view, and supplied tools/release.py release workflow.
 
+- AI assistance used:
+
+    - README.md: created with the help of an AI tool.
+    - evidence.md: an AI tool was used to format the content. The observations, results and responses recorded here are my own.
+
 - Status per outcome: demonstrated independently / demonstrated with a prompt / completed with guided support / not yet demonstrated:
 
-    - Typed models →  demonstarted independently
-    - Core logic →  demonstarted independently
-    - Browser lifecycle →  demonstarted independently
-    - API loading/failure →  demonstarted independently
-    - Debugging/regression →  ompleted with guided support
-    - Event evidence →  ompleted with guided support
-    - Local release →  demonstarted independently
+    - Typed models → demonstrated independently
+    - Core logic → demonstrated independently
+    - Browser lifecycle → demonstrated independently
+    - API loading/failure → demonstrated independently
+    - Debugging/regression → completed with guided support
+    - Event evidence → completed with guided support
+    - Local release → demonstrated independently
 
 - Environment blocked (separately, with what was blocked):
 Initially, npm test could not run the browser tests because the Playwright Chromium executable was missing. After installing Chromium with npx playwright install chromium, the environment issue was resolved. Final browser result: 10 passed, 0 failed.
